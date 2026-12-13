@@ -12,7 +12,7 @@
 
 ## 人设 · 伊熵 星祈
 
-| <img src="./persona_adult.png" height="480" alt="原版 · 伊熵星祈" /> | <img src="./persona_chibi.png" height="480" alt="Q 版 · 伊熵星祈" /> | <img src="./persona_young.png" height="480" alt="幼态 · 伊熵星祈" /> |
+| <img src="./persona_adult.png" height="560" alt="原版 · 伊熵星祈" /> | <img src="./persona_chibi.png" height="560" alt="Q 版 · 伊熵星祈" /> | <img src="./persona_young.png" height="560" alt="幼态 · 伊熵星祈" /> |
 |:---:|:---:|:---:|
 | **原版** · 20 岁 | **Q 版** · 2 头身 | **幼态** · 约 7 岁 |
 
