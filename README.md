@@ -10,18 +10,18 @@
 
 ---
 
-## 动漫 · 我喜欢的角色
+## 动漫 · 我推
 
 | | |
 |:---:|:---:|
 | <img src="https://raw.githubusercontent.com/RikkaLove0721/RikkaLove0721.github.io/main/assets/img/rika.jpg" width="340" alt="小鸟游六花" /><br/>**小鸟游六花** · *Rikka Takanashi*<br/>「放逐吧，这个世界。」 | |
 | | <img src="https://raw.githubusercontent.com/RikkaLove0721/RikkaLove0721.github.io/main/assets/img/illya.png" width="340" alt="伊莉雅斯菲尔" /><br/>**伊莉雅斯菲尔** · *Illyasviel*<br/>「我，是魔法少女。」 |
 | <img src="https://raw.githubusercontent.com/RikkaLove0721/RikkaLove0721.github.io/main/assets/img/mirai.jpg" width="340" alt="栗山未来" /><br/>**栗山未来** · *Mirai Kuriyama*<br/>「我不讨厌你哦。」 | |
-| | <img src="https://raw.githubusercontent.com/RikkaLove0721/RikkaLove0721.github.io/main/assets/img/eris.jpg" width="340" alt="艾莉丝" /><br/>**艾莉丝** · *Eris Boreas Greyrat*<br/>「命运，早已注定。」 |
+| | <img src="https://raw.githubusercontent.com/RikkaLove0721/RikkaLove0721.github.io/main/assets/img/eris.jpg" width="340" alt="艾莉丝" /><br/>**艾莉丝** · *Eris Boreas Greyrat*<br/>「满眼都是你」 |
 
 ---
 
-## 物理 · 我仰望的人
+## 物理 · 仰望
 
 | | |
 |:---:|:---:|
