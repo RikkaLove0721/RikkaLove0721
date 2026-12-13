@@ -19,7 +19,7 @@
 <div align="center">
   <b>伊熵 星祈</b> · <i>Rikka</i><br/>
   <code>猫耳</code> <code>银白挑染</code> <code>琥珀瞳</code> <code>原子发夹</code> <code>水手服</code> <code>物理 × 独立游戏</code><br/>
-  <sub>160 cm · 11.17 · 慢热内敛，一聊到物理和游戏就立刻变成话痨。</sub>
+  <sub>160 cm · 11.17 · 乖巧内敛，一聊到喜欢的事就立刻变成话痨。</sub>
 </div>
 
 ## 动漫 · 我推
