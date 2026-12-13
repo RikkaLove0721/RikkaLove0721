@@ -12,15 +12,15 @@
 
 ## 人设 · 伊熵 星祈
 
-<div align="center">
-  <img src="./persona.png" width="260" alt="伊熵 星祈 · 猫耳形态" />
-  <br/><br/>
-  <b>伊熵 星祈</b> · <i>Rikka</i><br/>
-  <code>猫耳</code> <code>银白挑染</code> <code>琥珀瞳</code> <code>原子发夹</code> <code>水手服</code> <code>物理 × 二次元</code><br/>
-  <sub>160 cm · 11.17 · 反差内敛，一聊到二次元就立刻变成话痨。</sub>
-</div>
+| <img src="./persona_adult.png" height="480" alt="原版 · 伊熵星祈" /> | <img src="./persona_chibi.png" height="480" alt="Q 版 · 伊熵星祈" /> | <img src="./persona_young.png" height="480" alt="幼态 · 伊熵星祈" /> |
+|:---:|:---:|:---:|
+| **原版** · 20 岁 | **Q 版** · 2 头身 | **幼态** · 约 7 岁 |
 
----
+<div align="center">
+  <b>伊熵 星祈</b> · <i>Rikka</i><br/>
+  <code>猫耳</code> <code>银白挑染</code> <code>琥珀瞳</code> <code>原子发夹</code> <code>水手服</code> <code>物理 × 独立游戏</code><br/>
+  <sub>160 cm · 11.17 · 慢热内敛，一聊到物理和游戏就立刻变成话痨。</sub>
+</div>
 
 ## 动漫 · 我推
 
