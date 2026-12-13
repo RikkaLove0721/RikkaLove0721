@@ -33,7 +33,7 @@
 
 ## 项目
 
-- 🐉 [**孤高旅斗**](https://github.com/RikkaLove0721/Personal-AI-game) —— 勇者系列合并版：打巨龙、局域网对决，带独立服务端。
+- 🐉 [**孤高旅斗 · Solitary Wanderer's Strife**](https://github.com/RikkaLove0721/Solitary-Wanderer-Strife) —— 勇者系列合并版：打巨龙、局域网对决，带独立服务端。
 - 🚗 [**Curvature-Start-Game**](https://github.com/RikkaLove0721/Curvature-Start-Game) —— 自由组装车辆参与作战，多种竞技与娱乐模式，支持联机。
 - ⛏ [**MC 工程图**](https://github.com/RikkaLove0721/Image-to-MC) —— 把建筑照片转成 Minecraft 1.12.2 的方块模型，附方块清单与预览。
 - 🖥 [**RikkaLove0721.github.io**](https://github.com/RikkaLove0721/RikkaLove0721.github.io) —— 我的个人主页源码，纯静态零构建。
